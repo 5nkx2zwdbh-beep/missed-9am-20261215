@@ -12,3 +12,4 @@ out_folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out_folder.mkdir(parents=True, exist_ok=True)
 (out_folder / "entry.txt").write_text(missed_line + "\n", encoding="utf-8")
 print(missed_line)
+# Revised: output shape checked, excuse stays one line.
